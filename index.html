@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Javascript Web Output #1</title>
+<style>
+.even { color: green; }
+.odd { color: blue; }
+#numberList { list-style: none; padding-left: 0; }
+.hidden { display: none; }
+</style>
+</head>
+
+<body>
+
+<h1>Javascript Web Output #1</h1>
+
+Insert any Positive Numbers:
+<input type="number" id="numberInput"><br>
+<button onclick="insertNumber()">Insert</button>
+<button onclick="clearEntry()">Clear Entry</button>
+
+
+
+    <fieldset>
+        <legend>Inserted Numbers</legend>
+        <ol id="numberList"></ol>
+        <div id="statsContainer" class="hidden">
+            <div id="totalContainer"><b>TOTAL:</b> <span id="total">0</span></div>
+            <div id="hlContainer"><b>HIGHEST:</b> <span id="highest"></span><br><b>LOWEST:</b> <span id="lowest"></span></div>
+        </div>
+    </fieldset>
+    
+<button onclick="clearItems()" id="clearItemsBtn" class="hidden">Clear Items</button>
+<button onclick="getTotal()" id="getTotalBtn" class="hidden">Get Total</button>
+<button onclick="identifyHL()" id="identifyHLBtn" class="hidden">Identify Highest and Lowest Number</button>
+
+Sort by:
+<select onchange="sortNumbers(this.value)" id="sortSelect" class="hidden">
+<option>Please select</option>
+<option value="asc">Ascending</option>
+<option value="desc">Descending</option>
+</select>
+
+<script src="script.js"></script>
+
+</body>
+</html>
